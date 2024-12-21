@@ -18,4 +18,4 @@
 6.2 User Test Results . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
 
 
-Report can be found at: 
+Report can be found at: "https://github.com/atakanozguner/swe573-ozguner/blob/main/swe573_report.pdf":https://github.com/atakanozguner/swe573-ozguner/blob/main/swe573_report.pdf
